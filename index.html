@@ -1,128 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eugene Mukosa's Page</title>
-  <style>
-    :root {
-      --bg: #0b101b;
-      --card: #121a2d;
-      --border: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #172038 0%, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 24px;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 440px;
-      background: rgba(18, 26, 45, 0.85);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 36px 24px;
-      text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-
-    .avatar {
-      width: 88px;
-      height: 88px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #38bdf8, #6366f1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
-      font-weight: 700;
-      margin: 0 auto 16px;
-      color: #0b101b;
-    }
-
-    h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
-
-    .bio {
-      font-size: 14px;
-      color: var(--muted);
-      margin-bottom: 28px;
-      line-height: 1.5;
-    }
-
-    .links { display: flex; flex-direction: column; gap: 12px; }
-
-    .link-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 18px;
-      background: #0f172a;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      color: var(--text);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 500;
-      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-    }
-
-    .link-btn:hover {
-      transform: translateY(-2px);
-      border-color: var(--accent);
-      background: #16223d;
-    }
-
-    .link-btn span.tag { font-size: 12px; color: var(--muted); }
-
-    footer { margin-top: 26px; font-size: 12px; color: #64748b; }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eugene Lemayian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <main class="container">
-    <div class="avatar">EM</div>
-    <h1>Eugene Mukosa</h1>
-    <p class="bio">BBIT @ Riara University • Building in Python &amp; Sports Analytics (epl-model) • Data, Football &amp; Code • Nairobi, Kenya</p>
+<body class="dark">
 
-    <div class="links">
-      <a class="link-btn" href="https://www.linkedin.com/in/eugene-lemayian-543a95378" target="_blank" rel="noopener">
-        <span>LinkedIn</span>
-        <span class="tag">Connect →</span>
-      </a>
-
-      <a class="link-btn" href="https://github.com/MEugene777/epl-model" target="_blank" rel="noopener">
-        <span>EPL Match Predictor</span>
-        <span class="tag">GitHub →</span>
-      </a>
-
-      <a class="link-btn" href="https://x.com/YOUR_TWITTER_HANDLE" target="_blank" rel="noopener">
-        <span>Twitter / X</span>
-        <span class="tag">Follow →</span>
-      </a>
-
-      <a class="link-btn" href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener">
-        <span>Instagram</span>
-        <span class="tag">Follow →</span>
-      </a>
+  <nav class="topbar">
+    <span class="logo">Eugene<span class="accent">.</span></span>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#outdoors">Sport &amp; Hiking</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" class="toggle-btn">Light Mode</button>
     </div>
+  </nav>
 
-    <footer>© <span id="year"></span> Eugene Mukosa</footer>
+  <main class="container">
+    <!-- Hero Card -->
+    <header class="hero-card">
+      <div class="glow"></div>
+      <img src="me.jpg.PNG" alt="Eugene Lemayian" class="profile-pic" onerror="this.style.display='none'">
+      <span class="badge">Available for opportunities</span>
+      <h1>Eugene Lemayian</h1>
+      <p class="subtitle">BBIT Student at Riara University &bull; Python &amp; Data &bull; Event Coordinator &bull; Nairobi, Kenya</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="https://www.linkedin.com/in/eugene-lemayian-543a95378" target="_blank" rel="noopener noreferrer" class="btn-ghost">LinkedIn</a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p class="about-text">
+        I am a Bachelor of Business Information Technology (BBIT) undergraduate at Riara University in Nairobi, bridging software engineering, data analysis, and strategic event coordination. Off the screen, I play football, squash, and golf, log miles on Strava, and hike across East Africa.
+      </p>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="card">
+      <h2>Interests &amp; Focus</h2>
+      <p class="section-sub">Click a pill to see what I work on.</p>
+      <div class="tags">
+        <button class="tag active" data-key="Sports Analytics">Sports Analytics</button>
+        <button class="tag" data-key="Football & Tournaments">Football &amp; Tournaments</button>
+        <button class="tag" data-key="Squash & Golf">Squash &amp; Golf</button>
+        <button class="tag" data-key="Running & Hiking">Running &amp; Hiking</button>
+        <button class="tag" data-key="Python & Databases">Python &amp; Databases</button>
+        <button class="tag" data-key="AI & Data Annotation">AI &amp; Data Annotation</button>
+      </div>
+      <div id="interest-note" class="note-box">
+        Building Poisson-distribution scripts in Python (NumPy, SciPy, Pandas) to forecast Premier League fixtures like Manchester United vs. Arsenal.
+      </div>
+    </section>
+
+    <!-- Sport & Outdoors Highlights -->
+    <section id="outdoors" class="card">
+      <h2>Sport, Golf &amp; Hiking</h2>
+      <p class="section-sub">Clubs, leagues, and trails outside the terminal.</p>
+      <div class="grid">
+        <article class="item-card">
+          <div class="item-meta">Racquet Sport</div>
+          <h3>Squash &mdash; Parklands Sports Club</h3>
+          <p>Competed up to Division 3 at Parklands Sports Club.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Golf</div>
+          <h3>Limuru Golf Club</h3>
+          <p>Member at Limuru Golf Club.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Football</div>
+          <h3>Wings &amp; Fullbacks (WNF All Stars)</h3>
+          <p>Event Manager and player; <a href="https://instagram.com/REPLACE_WNF_HANDLE" target="_blank" rel="noopener noreferrer" class="inline-link">Instagram</a>.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Endurance &amp; Trails</div>
+          <h3>Running &amp; Hiking</h3>
+          <p>Completed Mt. Longido (Arusha) and Kithobokoni with <a href="https://instagram.com/REPLACE_KIBALI_HANDLE" target="_blank" rel="noopener noreferrer" class="inline-link">Kibali Traders</a>. <a href="https://strava.app.link/P10h4n4f58b" target="_blank" rel="noopener noreferrer" class="inline-link">Strava</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="card">
+      <h2>Featured Projects</h2>
+      <p class="section-sub">A mix of data modeling, web development, and tournament ops.</p>
+      <div class="grid">
+        <article class="item-card">
+          <div class="item-meta">Python &bull; Data Science</div>
+          <h3>predict_match.py</h3>
+          <p>A Poisson-distribution match prediction script built with NumPy, SciPy, and Pandas to simulate goal probabilities and forecast Premier League fixtures.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Event Ops &bull; Format Design</div>
+          <h3>Mootball 5.0</h3>
+          <p>Designed the group draw, dual-turf timetable, and 31-match tournament format for a 16-team competitive football tournament featuring WNF All Stars.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">HTML &bull; CSS</div>
+          <h3>Riara School of Computing Prototype</h3>
+          <p>Built a responsive, multi-section prototype webpage for the Riara School of Computing using clean semantic HTML and modern CSS layout techniques.</p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Research &amp; Strategy</div>
+          <h3>Business &amp; Academic Research</h3>
+          <p>Authored analytical studies including an examination of COVID-19's impact on Kenyan businesses and a corporate profile of Bidco Africa's vision, mission, and structure.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="card">
+      <h2>Experience &amp; Roles</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Event Manager &mdash; Wings and Fullbacks (WNF All Stars)</h3>
+            <span class="timeline-date">Ongoing</span>
+          </div>
+          <p>Coordinate team logistics, fixtures, dual-turf scheduling, and tournament operations for community football events in Nairobi.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Audio &amp; AI Data Contributor</h3>
+            <span class="timeline-date">2026</span>
+          </div>
+          <p>Participated in conversational audio data collection across English and Kiswahili queues on Fluffle, and explored screen-recording data workflows on Crowtado.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Multilingual Lyrics Production &amp; QA Contributor</h3>
+            <span class="timeline-date">May &ndash; Jun 2026</span>
+          </div>
+          <p>Completed 117 French Lyric Production and Dictation tasks across multiple batches, verifying, transcribing, and formatting lyrics against audio tracks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="skills" class="card">
+      <h2>Tools &amp; Stack</h2>
+      <div class="skills-wrap">
+        <span class="skill-pill">Python 3</span>
+        <span class="skill-pill">NumPy &amp; SciPy</span>
+        <span class="skill-pill">Pandas</span>
+        <span class="skill-pill">PostgreSQL</span>
+        <span class="skill-pill">HTML &amp; CSS</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">Java Swing</span>
+        <span class="skill-pill">Git &amp; GitHub</span>
+        <span class="skill-pill">VS Code</span>
+        <span class="skill-pill">Event Logistics</span>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p class="section-sub">Reach out for projects, tournaments, or collaborations.</p>
+      <div class="grid">
+        <article class="item-card">
+          <div class="item-meta">Direct</div>
+          <h3>Phone &amp; Email</h3>
+          <p>Phone: <a href="tel:+254792373697" class="inline-link">0792 373 697</a></p>
+          <p>Email: <a href="mailto:4eugenelemayan@gmail.com" class="inline-link">4eugenelemayan@gmail.com</a></p>
+          <div class="hero-actions" style="margin-top: 0.75rem;">
+            <button type="button" class="btn-ghost" id="copy-phone">Copy Number</button>
+            <button type="button" class="btn-ghost" id="copy-email">Copy Email</button>
+          </div>
+          <p class="section-sub" id="copy-status" style="margin-top: 0.5rem;"></p>
+        </article>
+        <article class="item-card">
+          <div class="item-meta">Profiles</div>
+          <h3>LinkedIn, Strava &amp; Instagram</h3>
+          <p>
+            <a href="https://www.linkedin.com/in/eugene-lemayian-543a95378" target="_blank" rel="noopener noreferrer" class="inline-link">LinkedIn</a> &bull;
+            <a href="https://strava.app.link/P10h4n4f58b" target="_blank" rel="noopener noreferrer" class="inline-link">Strava</a> &bull;
+            <a href="https://instagram.com/REPLACE_YOUR_HANDLE" target="_blank" rel="noopener noreferrer" class="inline-link">Instagram</a>
+          </p>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <footer class="footer">
+    <p>&copy; 2026 Eugene Lemayian &bull; Built in Nairobi</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
